@@ -39,8 +39,8 @@
     eyes: ClothingEyesHudMedical
     mask: ClothingMaskMimeMedical
     neck: ClothingNeckStethoscope
-    jumpsuit: ClothingUniformJumpsuitMedicalDoctor
-    shoes: ClothingShoesColorWhite
+    jumpsuit: ClothingMedicalMimeJumpsuit
+    shoes: ClothingShoesBootsLaceup
     id: MedicalMimePDA
     ears: ClothingHeadsetMedical
     belt: ClothingBeltMedicalSuspendersFilled
@@ -55,8 +55,8 @@
     eyes: ClothingEyesHudMedical
     mask: ClothingMaskMimeMedical
     neck: ClothingNeckStethoscope
-    jumpsuit: ClothingUniformJumpsuitMedicalDoctor
-    shoes: ClothingShoesColorWhite
+    jumpsuit: ClothingMedicalMimeJumpsuit
+    shoes: ClothingShoesBootsLaceup
     id: MedicalMimePDA
     ears: ClothingHeadsetMedical
     belt: ClothingBeltMedicalSuspenders
