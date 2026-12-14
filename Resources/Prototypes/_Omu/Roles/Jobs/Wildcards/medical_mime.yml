@@ -9,6 +9,9 @@
     - !type:RoleTimeRequirement
       role: JobMime
       time: 1h #1 hr
+    - !type:DepartmentTimeRequirement
+      department: Medical
+      time: 2.5h #2.5 hrs, same as medical doctor
   startingGear: MedicalMimeGear
   icon: "JobIconMedicalMime"
   supervisors: job-supervisors-cmo
@@ -27,7 +30,7 @@
     components:
     - type: MimePowers
       preventWriting: true
-    - type: FrenchAccent
+    - type: FrenchAccent # oh oui oui oui it is paris
   - !type:AddComponentSpecial
     components:
     - type: SurgerySpeedModifier
@@ -49,7 +52,7 @@
     back:
 
 - type: chameleonOutfit
-  id: MedicalMimeChameleonOutfit
+  id: MedicalMimeChameleonOutfit #i dont know what chameleon sets are usually composed of so im just gonna make this eeeeverything medmimes spawn with, change it and shout at me if this is wrong
   job: MedicalMime
   equipment:
     eyes: ClothingEyesHudMedical

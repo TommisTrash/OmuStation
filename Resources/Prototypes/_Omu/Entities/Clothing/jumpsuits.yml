@@ -336,7 +336,7 @@
 - type: entity
   parent: [ClothingUniformBase, ClothingUniformFoldableBase]
   id: ClothingMedicalMimeJumpsuit
-  name: medical mime jumpsuit
+  name: medical mime suit
   description: ..!
   components:
   - type: Sprite
