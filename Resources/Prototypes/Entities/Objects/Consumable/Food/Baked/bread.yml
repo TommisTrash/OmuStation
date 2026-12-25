@@ -825,6 +825,12 @@
           Quantity: 5
         - ReagentId: Vitamin
           Quantity: 1
+  # Omu start
+  - type: Tag
+    tags:
+      - Bread
+      - Slice
+  # Omu end
 # Tastes like bread, butter.
 
 - type: entity

@@ -148,6 +148,11 @@
         color: "#f70000"
       - state: alpha-filling-inhand-right
         color: "#f70000"
+  # Omu start
+  - type: Tag
+    tags:
+      - OviniaEdible
+  # Omu end
 
 # Burger
 
@@ -1263,6 +1268,11 @@
         color: "#f0d8a1"
       - state: alpha-filling-inhand-right
         color: "#e5ad29"
+  # Omu start
+  - type: Tag
+    tags:
+      - OviniaEdible
+  # Omu end
 # Tastes like bun, tofu.
 
 - type: entity
