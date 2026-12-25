@@ -878,6 +878,12 @@
           Quantity: 6
         - ReagentId: Vitamin
           Quantity: 5
+  # Omu start
+  - type: Tag
+    tags:
+      - Bread
+      - Slice
+  # Omu end
 # Tastes like garlic, Italy.
 
 - type: entity
