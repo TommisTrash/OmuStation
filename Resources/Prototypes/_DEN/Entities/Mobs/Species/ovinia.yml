@@ -6,6 +6,14 @@
   parent: BaseMobSpeciesOrganic
   id: MobOvinia
   components:
+  # Omu start
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepHighHeels
+      params:
+        volume: -6
+        variation: 0.09
+  # Omu end
   - type: Sprite
     noRot: true
     # Omu start
