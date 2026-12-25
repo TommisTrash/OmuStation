@@ -88,6 +88,12 @@
   id: FoodSnackChips
   description: Commander Riker's What-The-Crisps.
   components:
+  # Omu start
+  - type: Tag
+    tags:
+      - FoodSnack
+      - OviniaEdible
+  # Omu emd
   - type: FlavorProfile
     flavors:
       - oily
@@ -180,6 +186,12 @@
   name: energy bar
   description: An energy bar with a lot of punch.
   components:
+  # Omu start
+  - type: Tag
+    tags:
+      - FoodSnack
+      - OviniaEdible
+  # Omu end
   - type: FlavorProfile
     flavors:
       - nutty
@@ -233,6 +245,12 @@
   - type: Edible
     trash:
     - FoodPacketPopcornTrash
+  # Omu start
+  - type: Tag
+    tags:
+      - FoodSnack
+      - OviniaEdible
+  # Omu end
 
 - type: entity
   name: 4no raisins
@@ -271,6 +289,12 @@
   - type: Edible
     trash:
     - FoodPacketSemkiTrash
+  # Omu start
+  - type: Tag
+    tags:
+      - FoodSnack
+      - OviniaEdible
+  # Omu end
 
 - type: entity
   name: sus jerky
@@ -568,6 +592,7 @@
     tags:
     - FoodSnack
     - ReptilianFood
+    - OviniaEdible
   - type: SolutionContainerManager
     solutions:
       food:
