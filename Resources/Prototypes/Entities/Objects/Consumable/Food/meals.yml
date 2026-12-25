@@ -56,6 +56,9 @@
       - salty
   - type: Sprite
     state: fries
+  - type: Tag
+    tags:
+    - OviniaEdible # Omu
 # Tastes like fries, salt.
 
 - type: entity
@@ -92,6 +95,7 @@
   - type: Tag
     tags:
     - CarrotFries
+    - OviniaEdible # Omu
   - type: SolutionContainerManager
     solutions:
       food:
@@ -128,6 +132,9 @@
           Quantity: 1
         - ReagentId: TableSalt
           Quantity: 1
+  - type: Tag
+    tags:
+    - OviniaEdible # Omu
 # Tastes like nachos.
 
 - type: entity
@@ -212,6 +219,9 @@
         reagents:
         - ReagentId: Nutriment
           Quantity: 1
+  - type: Tag
+    tags:
+    - OviniaEdible # Omu
 # Tastes like parsnips, salt.
 
 - type: entity
@@ -256,6 +266,9 @@
       - potatoes
   - type: Sprite
     state: yakiimo
+  - type: Tag
+    tags:
+    - OviniaEdible # Omu
 # Tastes like sweet potato.
 
 - type: entity

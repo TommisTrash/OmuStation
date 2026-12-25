@@ -216,6 +216,12 @@
           Quantity: 2
         - ReagentId: Allicin
           Quantity: 3
+  # Omu start
+  - type: Tag
+    tags:
+    - Vegetable
+    - Soup # im tagging salads with 'soup' because for that seems to be the precedent for some reason
+  # Omu end
 
 - type: entity
   name: caesar salad
@@ -269,6 +275,12 @@
           Quantity: 2
         - ReagentId: Allicin
           Quantity: 2
+  # Omu start
+  - type: Tag
+    tags:
+    - Vegetable
+    - Soup
+  # Omu end
 
 - type: entity
   name: fruit salad
@@ -394,6 +406,11 @@
     layers:
     - state: bowl
     - state: rice
+  # Omu start
+  - type: Tag
+    tags:
+    - OviniaEdible # deadass asked myself if rice was a vegetable while tagging this one fml
+  # Omu end
 
 - type: entity
   name: egg-fried rice
@@ -583,6 +600,12 @@
           Quantity: 6
         - ReagentId: Amatoxin
           Quantity: 6
+  # Omu start
+  - type: Tag
+    tags:
+    - Vegetable # mushrooms are kinda like vegetables
+    - Soup
+  # Omu end
 
 # Soup
 
@@ -720,6 +743,12 @@
           Quantity: 9
         - ReagentId: Water
           Quantity: 10
+  # Omu start
+  - type: Tag
+    tags:
+    - OviniaEdible
+    - Soup
+  # Omu end
 
 - type: entity
   name: vegetable soup
@@ -748,6 +777,12 @@
           Quantity: 10
         - ReagentId: Oculine
           Quantity: 1
+  # Omu start
+  - type: Tag
+    tags:
+    - Vegetable
+    - Soup
+  # Omu end
 
 - type: entity
   name: nettle soup

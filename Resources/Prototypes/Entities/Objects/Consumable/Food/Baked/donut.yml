@@ -10,6 +10,7 @@
   - type: Tag
     tags:
     - Donut
+    - OviniaEdible # Omu
   - type: Sprite
     sprite: Objects/Consumable/Food/Baked/donut.rsi
   - type: SolutionContainerManager
@@ -32,6 +33,7 @@
     tags:
     - Donut
     - Fruit
+    - OviniaEdible # Omu
 # Tastes like donut.
 
 # The sprinkles are now an overlay, so you can put them on any donut! If we really

@@ -61,6 +61,12 @@
         reagents:
         - ReagentId: Nutriment
           Quantity: 3.3 # 1/2 of a bun
+  # Omu start
+  - type: Tag # makes bottom buns inedible to ovinia so they cant use burgers to bypass diet restrictions
+    tags:
+    - Bread
+    - Slice
+  # Omu end
 
 - type: entity
   parent: FoodBreadSliceBase

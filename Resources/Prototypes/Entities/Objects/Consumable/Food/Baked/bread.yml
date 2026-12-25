@@ -17,6 +17,7 @@
   - type: Tag
     tags:
     - Bread
+    - OviniaEdible # Omu
   - type: SolutionContainerManager
     solutions:
       food:
@@ -39,6 +40,7 @@
     tags:
     - Bread
     - Slice
+    - OviniaEdible # Omu
   - type: SolutionContainerManager
     solutions:
       food:
@@ -250,6 +252,11 @@
           Quantity: 20
         - ReagentId: Vitamin
           Quantity: 5
+  # Omu start
+  - type: Tag # overrides tags to get rid of oviniaedible because idk how else to do that aha
+    tags:
+    - Bread
+  # Omu end
 # Tastes like bread, cheese.
 
 - type: entity
@@ -275,6 +282,11 @@
           Quantity: 4
         - ReagentId: Vitamin
           Quantity: 1.2
+  # Omu start
+  - type: Tag
+    tags:
+    - Bread
+  # Omu end
 
 - type: entity
   name: meat bread
@@ -686,6 +698,7 @@
   - type: Tag #Goobstation
     tags:
     - BreadEmergency
+    - OviniaEdible
   - type: GibThisGuy  #Goobstation
     requireBoth: true
     icNames:

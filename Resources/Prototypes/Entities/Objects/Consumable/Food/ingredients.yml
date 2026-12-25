@@ -667,6 +667,11 @@
     - 0,0,2,1
   - type: Sprite
     state: pizzabread
+  # Omu start
+  - type: Tag
+    tags:
+      - OviniaEdible
+  # Omu end
 
 - type: entity
   parent: FoodBakingBase
@@ -905,6 +910,11 @@
   - type: SliceableFood
     count: 3
     slice: FoodTofuSlice
+  # Omu start
+  - type: Tag
+    tags:
+    - OviniaEdible
+  # Omu end
 
 - type: entity
   parent: FoodBakingBase
@@ -931,6 +941,7 @@
   - type: Tag
     tags:
     - Slice
+    - OviniaEdible
 
 - type: entity
   name: burned mess

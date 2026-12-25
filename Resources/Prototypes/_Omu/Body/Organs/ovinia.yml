@@ -13,6 +13,7 @@
       - Pill
       - Crayon
       - Paper
+      - OviniaEdible
   - type: SolutionContainerManager
     solutions:
       stomach:

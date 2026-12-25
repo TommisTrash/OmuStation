@@ -161,6 +161,12 @@
     - state: mushroom
   - type: SliceableFood
     slice: FoodPizzaMushroomSlice
+# Omu start
+    tags:
+    - Pizza
+    - ReptilianFood
+    - OviniaEdible
+# Omu end
 
 - type: entity
   name: slice of mushroom pizza
@@ -178,6 +184,12 @@
     - state: mushroom-slice
   - type: Item
     heldPrefix: mushroom-slice
+# Omu start
+    tags:
+    - Pizza
+    - ReptilianFood
+    - OviniaEdible
+# Omu end
 # Tastes like crust, tomato, cheese, mushroom.
 
 - type: entity
@@ -210,6 +222,12 @@
           Quantity: 5
         - ReagentId: Vitamin
           Quantity: 5
+# Omu start
+    tags:
+    - Pizza
+    - ReptilianFood
+    - OviniaEdible
+# Omu end
 
 - type: entity
   name: slice of vegetable pizza
@@ -242,6 +260,12 @@
           Quantity: 1
         - ReagentId: Vitamin
           Quantity: 1
+# Omu start
+    tags:
+    - Pizza
+    - ReptilianFood
+    - OviniaEdible
+# Omu end
 
 # Tastes like crust, tomato, cheese, carrot.
 
@@ -585,7 +609,7 @@
     slice: FoodPizzaUraniumSlice
   - type: Tag
     tags:
-    - Meat
+    - OviniaEdible # Omu
     - Pizza
   - type: PointLight
     enabled: true
@@ -621,7 +645,7 @@
     heldPrefix: uranium-slice
   - type: Tag
     tags:
-    - Meat
+    - OviniaEdible # Omu
     - Pizza
     - Slice
   - type: PointLight
