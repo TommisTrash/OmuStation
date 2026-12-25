@@ -162,6 +162,7 @@
   - type: SliceableFood
     slice: FoodPizzaMushroomSlice
 # Omu start
+  - type: Tag
     tags:
     - Pizza
     - ReptilianFood
@@ -185,6 +186,7 @@
   - type: Item
     heldPrefix: mushroom-slice
 # Omu start
+  - type: Tag
     tags:
     - Pizza
     - ReptilianFood
