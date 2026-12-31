@@ -138,7 +138,6 @@
   - Reporter
   - TramDriver
   - RadioHost
-  - PartyMaker
   departments: [ Crew ]
 
 - type: jobSkills
@@ -250,7 +249,7 @@
 
 - type: jobSkills
   id: SecurityStaff
-  jobs: [ Detective, SecurityCadet, SecurityOfficer ]
+  jobs: [ Detective, SecurityCadet, SecurityOfficer, SecurityClown ]
   skills:
     Combat: 2
   specialties: [ Combat ]
@@ -342,20 +341,19 @@
   id: CommandMaid
   jobs: [ CommandMaid ]
   skills:
-    Cargo: 1
-    Combat: 1
-    Command: 1
-    Engineering: 1
-    Medical: 1
+    Command: 2
+  specialties: [ Command ]
   departments: [ Command, Crew ]
+  commands: [ Crew ] # change to service if/when implemented
 
 - type: jobSkills
-  id: SecurityClown
-  jobs: [ SecurityClown ]
+  id: PartyMaker
+  jobs: [ PartyMaker ]
   skills:
-    Combat: 1
-  specialties: [ Combat ]
-  departments: [ Crew, Security ]
+    Command: 1
+  specialties: [ Command ]
+  departments: [ Crew ]
+  commands: [ Crew ]
 
 - type: jobSkills
   id: CargoBosun

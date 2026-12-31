@@ -156,7 +156,11 @@
   groups:
   - ClownBackpack
   - SurvivalSecurity
-  - GroupSpeciesBreathToolSecurity
+  - GroupSpeciesBreathToolSecurityClown # Omu
+  - SecurityMelee # Omu
+  - SecurityClownEnvirohelm # Omu
+  - SecurityClownEnvirosuit # Omu
+  - SecurityClownEnvirogloves # Omu
 
 - type: roleLoadout
   id: JobCommandMaid
@@ -164,6 +168,9 @@
   - CommonBackpack
   - Survival
   - GroupSpeciesBreathTool
+  - CommandMaidEnvirohelm # Omu
+  - CommandMaidEnvirosuit # Omu
+  - CommandMaidEnvirogloves # Omu
 
 - type: roleLoadout
   id: JobPartyMaker
@@ -172,6 +179,9 @@
   - CommonBackpack
   - Survival
   - GroupSpeciesBreathTool
+  - PartyMakerEnvirohelm # Omu
+  - PartyMakerEnvirosuit # Omu
+  - PartyMakerEnvirogloves # Omu
 
 - type: roleLoadout
   id: JobVirologist
