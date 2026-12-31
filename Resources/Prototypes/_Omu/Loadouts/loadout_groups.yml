@@ -857,3 +857,91 @@
   loadouts:
   - ProfessorEnvirosuit
   - ScientistEnvirosuit
+
+# Job Distribution Error
+## Plasmaman
+### Security Clown
+- type: loadoutGroup
+  id: SecurityClownEnvirohelm
+  name: loadout-group-security-clown-envirohelm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityClownEnvirohelm
+
+- type: loadoutGroup
+  id: SecurityClownEnvirosuit
+  name: loadout-group-security-clown-envirosuit
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityClownEnvirosuit
+
+- type: loadoutGroup
+  id: SecurityClownEnvirogloves
+  name: loadout-group-security-clown-envirogloves
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityClownEnvirogloves
+
+### Party Maker
+- type: loadoutGroup
+  id: PartyMakerEnvirohelm
+  name: loadout-group-party-maker-envirohelm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - PartyMakerEnvirohelm
+
+- type: loadoutGroup
+  id: PartyMakerEnvirosuit
+  name: loadout-group-party-maker-envirosuit
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - PartyMakerEnvirosuit
+
+- type: loadoutGroup
+  id: PartyMakerEnvirogloves
+  name: loadout-group-party-maker-envirogloves
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - PartyMakerEnvirogloves
+
+### Command Maid
+- type: loadoutGroup
+  id: CommandMaidEnvirohelm
+  name: loadout-group-party-maker-envirohelm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - CommandMaidEnvirohelm
+
+- type: loadoutGroup
+  id: CommandMaidEnvirosuit
+  name: loadout-group-party-maker-envirosuit
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - CommandMaidEnvirosuit
+
+- type: loadoutGroup
+  id: CommandMaidEnvirogloves
+  name: loadout-group-party-maker-envirogloves
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - CommandMaidEnvirogloves
+
+## Vox
+### Security Clown
+- type: loadoutGroup
+  id: GroupSpeciesBreathToolSecurityClown
+  name: loadout-group-breath-tool
+  minLimit: 1
+  maxLimit: 1
+  hidden: true
+  loadouts:
+  - LoadoutSpeciesBreathToolSecurityClown

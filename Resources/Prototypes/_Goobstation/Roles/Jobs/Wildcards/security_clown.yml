@@ -42,14 +42,13 @@
   id: SecurityClownGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    mask: ClothingMaskClownSecurity
     jumpsuit: ClothingUniformJumpsuitClown
     shoes: ClothingShoesBootsJackFunny # Omu
     outerClothing: ClothingOuterArmorBasic
     id: SecurityClownPDA
     ears: ClothingHeadsetAltSecurityRegular
     belt: ClothingBeltSecurityFilled
-    pocket1: WeaponPistolMk58
+    pocket1: OfficerGunCase # Omu
     pocket2: BookSecurity
   storage:
     back:

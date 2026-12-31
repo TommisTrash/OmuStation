@@ -1,0 +1,26 @@
+- type: loadout
+  id: PartyMakerEnvirohelm
+  equipment:
+    head: ClothingHeadEnvirohelmColorWhite
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: PartyMakerEnvirosuit
+  equipment:
+    jumpsuit: ClothingUniformEnvirosuitEnviroslacks
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: PartyMakerEnvirogloves
+  equipment:
+    gloves: ClothingHandsGlovesEnviroglovesBlack
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman

@@ -154,3 +154,37 @@
   - CourierEnvirohelm
   - CourierEnvirosuit
   - CourierEnvirogloves
+
+# all roles from job distribution error event
+- type: roleLoadout
+  id: JobSecurityClown
+  groups:
+  - SecurityBackpack
+  - SurvivalSecurity
+  - GroupSpeciesBreathToolSecurityClown
+  - SecurityMelee
+  - SecurityClownEnvirohelm
+  - SecurityClownEnvirosuit
+  - SecurityClownEnvirogloves
+
+- type: roleLoadout
+  id: JobPartyMaker
+  groups:
+  - GroupSpeciesBreathTool
+  - GroupTankHarness
+  - CommonBackpack
+  - Survival
+  - PartyMakerEnvirohelm
+  - PartyMakerEnvirosuit
+  - PartyMakerEnvirogloves
+
+- type: roleLoadout
+  id: JobCommandMaid
+  groups:
+  - GroupSpeciesBreathTool
+  - GroupTankHarness
+  - CommonBackpack
+  - Survival
+  - CommandMaidEnvirohelm
+  - CommandMaidEnvirosuit
+  - CommandMaidEnvirogloves

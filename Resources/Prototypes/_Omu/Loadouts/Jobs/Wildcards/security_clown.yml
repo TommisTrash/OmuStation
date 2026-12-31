@@ -1,0 +1,32 @@
+# all actual clothing items in this are placeholder until someone feels like making security clown enviroblahblah sprites
+- type: loadout
+  id: SecurityClownEnvirohelm
+  equipment:
+    head: ClothingHeadEnvirohelmClown
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: SecurityClownEnvirosuit
+  equipment:
+    jumpsuit: ClothingUniformEnvirosuitClown
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: SecurityClownEnvirogloves
+  equipment:
+    gloves: ClothingHandsGlovesEnviroglovesClown
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: LoadoutSpeciesBreathToolSecurityClown
+  equipment:
+    mask: ClothingMaskClownSecurity

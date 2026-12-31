@@ -1,0 +1,27 @@
+# all actual clothing items in this are placeholder until someone feels like making command maid enviroblahblah sprites
+- type: loadout
+  id: CommandMaidEnvirohelm
+  equipment:
+    head: ClothingHeadEnvirohelmColorWhite
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: CommandMaidEnvirosuit
+  equipment:
+    jumpsuit: ClothingUniformEnvirosuitEnviroslacks
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
+
+- type: loadout
+  id: CommandMaidEnvirogloves
+  equipment:
+    gloves: ClothingHandsGlovesEnviroglovesBlack
+  effects:
+  - !type:SpeciesLoadoutEffect
+    species:
+    - Plasmaman
